@@ -1,0 +1,13 @@
+{
+  "name": "Ramadhan Berarti Berbagi - Rumah Qur'an Jayakarta",
+  "short_name": "RQJ Ramadhan",
+  "description": "Satu Aksi, Beribu Arti - Donasi Ramadhan 1448 H untuk 50 Rumah Qur'an Binaan, 1.350 Santri di DKI Jakarta.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b3d25",
+  "theme_color": "#0b3d25",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
