@@ -229,5 +229,25 @@ function cetakKwitansi(){
   setTimeout(()=>{document.getElementById('kwitansi').style.display='none'},500);
 }
 </script>
-</body>
+<script>
+// DAFTARIN SERVICE WORKER
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js')
+      .then(reg => console.log('SW RQJ aktif:', reg.scope))
+      .catch(err => console.log('SW gagal:', err));
+  });
+}
+
+// LOAD DATA JSON + SAMBUNGIN KE KWITANSI
+let DATA_RQJ = null;
+fetch('./data.json')
+  .then(r => r.json())
+  .then(d => {
+    DATA_RQJ = d;
+    console.log('Data RQJ loaded:', d.site.nama);
+    // Contoh sambung otomatis:
+    // document.getElementById('norek').innerText = d.donasi.norek;
+  });
+</script></body>
 </html>
